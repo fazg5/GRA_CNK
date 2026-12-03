@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gra CNK</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#111111"/>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/icon-192.png"/>
+</head>
+<body>
+  <div id="app">
+    <header class="appbar">
+      <h1 id="title">Gra terenowa CNK</h1>
+      <div class="appbar-actions">
+        <button id="mapBtn" class="icon" aria-label="Mapa" title="Mapa">🗺️</button>
+        <button id="adminBtn" class="icon" aria-label="Panel organizatora" title="Panel organizatora">⚙️</button>
+      </div>
+    </header>
+
+    <section id="start" class="view active">
+      <div class="card">
+        <h2>Wybierz grupę</h2>
+        <p>Każda grupa ma własny postęp zapisany tylko na tym tablecie.</p>
+        <div class="grid">
+          <button class="groupBtn" data-group="1">CZERWONI</button>
+          <button class="groupBtn" data-group="2">POMARAŃCZOWI</button>
+          <button class="groupBtn" data-group="3">ŻÓŁCI</button>
+          <button class="groupBtn" data-group="4">ZIELONI</button>
+          <button class="groupBtn" data-group="5">NIEBIESCY</button>
+          <button class="groupBtn" data-group="6">FIOLETOWI</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="task" class="view">
+      <div class="card">
+        <div class="task-head">
+          <div>
+            <div class="eyebrow" id="groupLabel"></div>
+            <h2 id="taskTitle">Zadanie</h2>
+          </div>
+          <div class="progress"><span id="progressText">0/6</span></div>
+        </div>
+        <p id="taskPrompt" class="prompt"></p>
+
+        <form id="answerForm" autocomplete="off">
+          <label for="answerInput" class="visually-hidden">Odpowiedź</label>
+          <input id="answerInput" type="text" inputmode="latin" autocapitalize="none" placeholder="Wpisz rozwiązanie..." required />
+          <button id="submitAnswer" type="submit">Potwierdź</button>
+        </form>
+
+        <div class="controls">
+          <button id="restartGroup" class="linklike">Zmień grupę</button>
+        </div>
+
+        <p id="feedback" role="alert" class="feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="final" class="view">
+      <div class="card success">
+        <h2>Gratulacje!</h2>
+        <p>Rozwiązaliście wszystkie zadania. Przed Wami kolejny etap!<br>Widzimy się o 11:30 w Teatrze Wysokich Napięć.</p>
+        <button id="finishBack" class="secondary">Wróć do wyboru grupy</button>
+      </div>
+    </section>
+
+    <dialog id="adminDialog">
+      <form method="dialog" id="adminForm">
+        <h3>Panel organizatora</h3>
+        <label>PIN <input id="adminPin" type="password" inputmode="numeric" placeholder="****" autocomplete="off"></label>
+        <menu>
+          <button value="cancel">Anuluj</button>
+          <button id="adminEnter" value="ok">Wejdź</button>
+        </menu>
+      </form>
+
+      <div id="adminPanel" class="hidden">
+        <h3>Utrzymanie</h3>
+        <div class="admin-grid">
+          <div class="admin-card">
+            <h4>Reset postępu</h4>
+            <div class="grid">
+              <button class="resetBtn" data-group="1">Reset RED</button>
+              <button class="resetBtn" data-group="2">Reset ORANGE</button>
+              <button class="resetBtn" data-group="3">Reset YELLOW</button>
+              <button class="resetBtn" data-group="4">Reset GREEN</button>
+              <button class="resetBtn" data-group="5">Reset BLUE</button>
+              <button class="resetBtn" data-group="6">Reset VIOLET</button>
+            </div>
+          </div>
+          <div class="admin-card">
+            <h4>Inne</h4>
+
+            <label for="pointsToFinish" style="display:block; margin-bottom:8px;">
+              Liczba poprawnych odpowiedzi kończących grę
+            </label>
+          <input
+            id="pointsToFinish"
+            type="number"
+            min="1"
+            step="1"
+            style="width:100%; margin-bottom:10px; padding:10px; border-radius:8px;"
+          />
+
+  <button id="savePointsToFinish" class="secondary">Zapisz limit punktów</button>
+  <button id="resetAll">Wyzeruj wszystko</button>
+  <button id="reloadTasks" class="secondary">Przeładuj zadania</button>
+</div>
+          
+          <div class="admin-card">
+            <h4>Wybór pytań do tej gry</h4>
+            <div id="questionSelector"></div>
+            <button id="saveQuestionSelection" class="secondary">Zapisz wybór pytań</button>
+          </div>
+        </div>
+        <menu>
+          <button id="closeAdmin">Zamknij</button>
+        </menu>
+      </div>
+    </dialog>
+    <dialog id="mapDialog">
+  <div class="map-modal">
+    <div class="map-top">
+      <div class="map-tabs">
+        <button id="tabParter" class="tab active" type="button">Parter</button>
+        <button id="tabPietro" class="tab" type="button">1. piętro</button>
+        <button id="tabKolejnosc" class="tab" type="button">Kolejność</button>
+      </div>
+      <button id="closeMap" class="secondary" type="button">Zamknij</button>
+    </div>
+
+    <div class="map-body">
+      <div id="mapParter" class="map-pane active">
+        <img src="maps/parter.png" class="map-object" alt="Mapa parteru">
+      </div>
+
+      <div id="mapPietro" class="map-pane">
+        <img src="maps/pietro1.png" class="map-object" alt="Mapa 1. piętra">
+      </div>
+
+      <div id="mapKolejnosc" class="map-pane">
+        <img src="maps/kolejnosc.png" class="map-object" alt="Kolejność zadań">
+      </div>
+    </div>
+  </div>
+</dialog>
+  </div>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

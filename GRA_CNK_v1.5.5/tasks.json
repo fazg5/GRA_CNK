@@ -1,0 +1,181 @@
+{
+  "questionPool": [
+    {
+      "id": "t1",
+      "prompt": "Wraz z wynalezieniem mikroskopu na początku XVII w. ludzkość musiała kompletnie zmienić swoje wyobrażenie o rzeczywistości. Świat w mikroskali okazał się być nieprawdopodbnie różnorodny i złożony. Z pomocą tego urządzenia ludzie zaczęli poznawać nowe tajemnice wszechświata.<br>Nasz/a inspirator/ka ma preparat, który skrywa jeszcze jeden sekret.<br>Czy dokopiecie się do niego?",
+      "answer": [
+        "Najwięcej piasku nie leży na pustyni",
+        "najwięcej piasku nie leży na pustyni",
+        "NAJWIĘCEJ PIASKU NIE LEŻY NA PUSTYNI",
+        "figa z makiem z pasternakiem",
+        "FIGA Z MAKIEM Z PASTERNAKIEM",
+        "Figa z makiem z pasternakiem"
+      ]
+    },
+    {
+      "id": "t2",
+      "prompt": "Z czego zrobione jest Odlotowe lustro?<br><img src='images/lustro.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "folia odblaskowa",
+        "FOLIA ODBLASKOWA",
+        "Folia odblaskowa",
+        "Folia Odblaskowa",
+        "z folii odblaskowej",
+        "Z FOLII ODBLASKOWEJ",
+        "Z folii odblaskowej",
+        "Z Folii Odblaskowej"
+      ]
+    },
+    {
+      "id": "t3",
+      "prompt": "Wahadło Foucalta to konstrukcja, która w prosty i widowiskowy sposób pokazuje ruch obrotowy Ziemi. Jest jednak miejsce na ziemi, gdzie wahadło Foucalta nie obracałoby się w ogóle.<br>Jak myślicie, gdzie to może być?<br><img src='images/wahadło.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "równik",
+        "Równik",
+        "RÓWNIK",
+        "na równiku",
+        "NA RÓWNIKU",
+        "Na równiku"
+      ]
+    },
+    {
+      "id": "t4",
+      "prompt": "Przed Wami znajdują się 3 turbiny. Włączcie wszystkie jednocześnie. Podajcie nazwę turbiny, której łopatki obracają się najdłużej.<br><img src='images/turbiny.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "Turbina Peltona",
+        "TURBINA PELTONA",
+        "turbina peltona",
+        "turbina Peltona",
+        "Peltona",
+        "peltona",
+        "PELTONA",
+        "Pelton",
+        "pelton",
+        "PELTON"
+      ]
+    },
+    {
+      "id": "t5",
+      "prompt": "4 z 5 podanych numerów telefonów różnią się jedynie 3 ostatnimi cyframi. Podaj liczby, które tworzą ostatnie 3 cyfry w tych numerach, porządkując je od największej do najmniejszej i oddzielając je myślnikami.<br><img src='images/popcorn.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "953-903-879-858"
+      ]
+    },
+    {
+      "id": "t6",
+      "prompt": "Kod binarny, czyli system dwójkowy, to system liczbowy używany w informatyce i elektronice bazujący na dwóch liczbach: 0 i 1. Jest to podstawowy język komputerów do przechowywania i przetwarzania danych. Ale mimo znaczącego rozwoju technologii, nic nie zastąpi rozmowy z żywym człowiekiem.<br>Uporządkujcie wartości od najniższej do najwyższej, oddzielając je myślnikami.",
+      "answer": [
+        "8-10-11-13-15"
+      ]
+    },
+    {
+      "id": "t7",
+      "prompt": "Przed Wami układ 3 zjeżdzalni. Przetestujcie, która z nich jest najszybsza.<br>Jak się nazywa kształt najszybszej zjeżdżalni w tym układzie?<br><img src='images/jazda.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "odwrócona cykloida",
+        "Odwrócona cykloida",
+        "ODWRÓCONA CYKLOIDA",
+        "cykloida",
+        "Cykloida",
+        "CYKLOIDA"
+      ]
+    },
+    {
+      "id": "t8",
+      "prompt": "Za co Albert Einstein otrzymał nagrodę Nobla?<br><img src='images/einstein.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "efekt fotoelektryczny",
+        "Efekt fotoelektryczny",
+        "Efekt Fotoelektryczny",
+        "EFEKT FOTOELEKTRYCZNY"
+      ]
+    },
+    {
+      "id": "t9",
+      "prompt": "Nasze oczy są czułe na 3 barwy: czerwoną, zieloną oraz niebieską. Od pierwszych liter ich nazw w języku angielskim mamy standard RGB. Z połączenia tych kolorów uzyskujemy wrażenie światła białego. Ustawcie światło właśnie w tym kolorze. Następnie połóżcie kolorowy szyfr na stole i regulując pokrętła odczytajcie hasło.<br><img src='images/RGB.jpg' style='max-width:70%; height:auto;'><br>",
+      "answer": [
+        "odbicie",
+        "Odbicie",
+        "ODBICIE"
+      ] 
+    },
+    {
+      "id": "t10",
+      "prompt": "Z której strony, patrząc przez okienko, osoba w pokoju wydaje się najniższa?<br><img src='images/pokoj.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "z lewej",
+        "Z LEWEJ",
+        "Z lewej",
+        "Z Lewej",
+        "z lewej strony",
+        "Z LEWEJ STRONY",
+        "Z lewej strony",
+        "Z Lewej Strony",
+        "lewa",
+        "LEWA",
+        "Lewa",
+        "lewa strona",
+        "LEWA STRONA",
+        "Lewa strona",
+        "Lewa Strona",
+        "po lewej",
+        "PO LEWEJ",
+        "Po lewej",
+        "Po Lewej",
+        "po lewej stronie",
+        "PO LEWEJ STRONIE",
+        "Po lewej stronie",
+        "Po Lewej Stronie"
+      ]
+    },
+    {
+      "id": "t11",
+      "prompt": "Rozeta potrafi rysować niezwykłe figury, ale tylko wtedy, gdy podasz prawidłowe wartości. Odszukaj wartość x/y, która pozwoli odtworzyć wzór ze zdjęcia. Zapisz liczbę w jak najprostszej postaci.<br>r=cos(x/y* φ)+2.0  x/y=?<br><img src='images/rozeta.jpg' style='max-width:60%; height:auto;'><br><em>",
+      "answer": [
+        "5"
+      ]
+    },
+    {
+      "id": "t12",
+      "prompt": "Szyfr Cezara to prosty szyfr podstawieniowy, w którym każda litera tekstu jawnego jest zastępowana literą przesuniętą o stałą liczbę pozycji w alfabecie.<br>Liczba pozycji, o którą przesunięto litery, jest równa liczbie godzin w ciągu doby.<br>Rozszyfrujcie hasło: SPAEWLBDKB<br>Rozwiązanie jest naszym autorskim tłumaczeniem pojęcia EDUTAINMENT!<br><img src='images/cezar.jpg' style='max-width:60%; height:auto;'><br>",
+      "answer": [
+        "rozdukacja",
+        "Rozdukacja",
+        "ROZDUKACJA"
+      ]
+    },
+    {
+      "id": "t13",
+      "prompt": "Czy dacie radę stawić czoła swoim lękom?<br>Włóżcie rękę i sprawdźcie!<br>Jakie zwierzę kryje się w eksponacie SIŁA SUGESTII?<br><img src='images/pajak.jpg' style='max-width:80%; height:auto;'><br>",
+      "answer": [
+        "Dalmatyńczyk",
+        "dalmatyńczyk",
+        "DALMATYŃCZYK",
+        "pies",
+        "PIES",
+        "Pies"
+      ]
+    }
+  ],
+  
+  "groups": {
+    "1": {
+      "startIndex": 0
+    },
+    "2": {
+      "startIndex": 2
+    },
+    "3": {
+      "startIndex": 4
+    },
+    "4": {
+      "startIndex": 6
+    },
+    "5": {
+      "startIndex": 8
+    },
+    "6": {
+      "startIndex": 10
+    }
+  }
+}
